@@ -72,3 +72,33 @@ button{
     color: white;
     font-weight: bold;
 }
+
+.random-information{
+    padding: 50px;
+    text-align: center;
+}
+
+.images-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+.text{
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+
+}
+.point{
+    max-width: 200px;
+}
+.image2{
+    padding: 70px;
+    flex: 1;
+    border: #3882F6 solid;
+}
+.random-title{
+    font-size: 30px;
+    font-weight: bold;
+}
